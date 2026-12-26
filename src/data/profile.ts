@@ -2,10 +2,10 @@ import type { Stat } from '../types';
 
 export const profile = {
   name: 'Aryan Phalke',
-  role: 'Software Engineer',
-  focus: 'React · TypeScript · Java',
+  role: 'Full-Stack AI Developer',
+  focus: 'React · TypeScript · Java · Python',
   location: 'Pune, Maharashtra, India',
-  email: 'aryanJobs14@gmail.com',
+  email: 'aryanjobs14@gmail.com',
   availability: 'Available to join immediately',
   links: {
     linkedin: 'https://linkedin.com/in/aryan-phalke',
@@ -16,7 +16,7 @@ export const profile = {
 };
 
 export const stats: Stat[] = [
-  { value: '~2 yrs', label: 'Building a CAD/PLM SaaS at Esko' },
+  { value: '2.5 yrs', label: 'Building a CAD/PLM SaaS at Esko' },
   { value: '33+', label: 'Features & fixes shipped' },
   { value: '10+', label: 'Production releases' },
   { value: '50%', label: 'Faster large-file thumbnails' },

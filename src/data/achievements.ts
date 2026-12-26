@@ -4,7 +4,7 @@ export const achievements: Achievement[] = [
   {
     kind: 'Award · Nov 2025',
     title: 'Pat on the Back Award, Esko',
-    detail: 'Recognised for migrating the CAD UI to the S2 format on deadline.',
+    detail: 'Recognised for event-driven bulk upload of 10,000+ files for the S2 migration, unifying CAD and Review data into one schema per organization.',
   },
   {
     kind: 'Publication · ERCICAM-2025',
@@ -18,7 +18,7 @@ export const achievements: Achievement[] = [
   },
   {
     kind: 'Knowledge sharing · Esko',
-    title: 'Claude KT sessions for the engineering team',
-    detail: 'Covered Claude’s architecture, prompt engineering and optimizing token usage.',
+    title: 'AI knowledge-transfer sessions for the engineering team',
+    detail: 'Covered LLM architecture, prompt engineering, token optimization and Copilot agents.',
   },
 ];

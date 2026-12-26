@@ -3,16 +3,16 @@ import type { Project } from '../types';
 export const projects: Project[] = [
   {
     id: 1,
-    title: 'AryanAI',
-    tagline: 'Multi-Agent ChatBot',
+    title: 'cortexAI',
+    tagline: 'Multi-Agent Assistant',
     description:
       'A full-stack multi-agent AI assistant built on microservices behind an API gateway.',
     highlights: [
-      'A LangChain/LangGraph router sends each query to a coding, image or chat agent and streams replies over SSE.',
-      'Firebase Google sign-in with Redis-backed sessions.',
-      'Generated images are stored in private S3 and served through pre-signed URLs.',
+      'A LangGraph router sends each chat message to one of six agents: chat, web search, coding, PDF, slides or images.',
+      'Retrieval-augmented answers: the search agent rewrites the question using chat history, retrieves live web sources, and passes them to the chat agent to ground its reply.',
+      'Replies stream to a React/TypeScript chat UI over SSE, with Google sign-in, Redis sessions, and private S3 files served by pre-signed URLs.',
     ],
-    techStack: ['MongoDB', 'Express', 'React', 'Node.js', 'LangGraph', 'Redis', 'AWS S3'],
+    techStack: ['LangGraph', 'LangChain', 'React', 'TypeScript', 'Node.js', 'Redis', 'AWS S3'],
     date: 'Oct 2026',
     github: 'https://github.com/AryanPhalke/Aryan_Assistant',
     featured: true,
@@ -24,11 +24,11 @@ export const projects: Project[] = [
     description:
       'Classifies face frames as real or fake, with results shown in real time.',
     highlights: [
-      'Fine-tuned XceptionNet on the DFDC dataset.',
-      'Flask inference backend with a React frontend.',
+      'Fine-tuned XceptionNet on the DFDC dataset with TensorFlow.',
+      'Served through a Python Flask REST API to a React UI.',
       'Published as “Deepfake Detection with XceptionNet” at ERCICAM-2025.',
     ],
-    techStack: ['Python', 'XceptionNet', 'Flask', 'React'],
+    techStack: ['Python', 'TensorFlow', 'XceptionNet', 'Flask', 'React'],
     date: 'Aug 2024 – Oct 2024',
     github: 'https://github.com/AryanPhalke/veriface',
     featured: true,
@@ -36,11 +36,11 @@ export const projects: Project[] = [
   {
     id: 3,
     title: 'College Recommendation System',
-    tagline: 'ML + OpenAI API',
+    tagline: 'LLM Document Extraction',
     description:
-      'Predicts colleges for CET/JEE candidates from percentile, rank, category and other parameters, covering 300+ colleges.',
+      'An LLM extraction pipeline that turned 1,000+ PDF pages of admission cutoffs into structured data with the OpenAI API, powering an admission predictor for 300+ colleges.',
     highlights: [],
-    techStack: ['Python', 'OpenAI API', 'Machine Learning'],
+    techStack: ['OpenAI API', 'Node.js', 'Express.js', 'MongoDB'],
     date: 'Nov 2023',
     github: 'https://github.com/AryanPhalke',
   },

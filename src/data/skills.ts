@@ -2,31 +2,31 @@ import type { Skill } from '../types';
 
 export const skills: Skill[] = [
   {
-    category: 'AI & ML',
-    items: ['RAG', 'LangChain', 'LangGraph', 'Multi-Agent Systems', 'Prompt Engineering', 'LLMs', 'OpenAI API', 'Machine Learning', 'Deep Learning (XceptionNet)', 'Copilot', 'Cursor'],
-  },
-  {
-    category: 'Languages & Databases',
-    items: ['Java', 'Python', 'JavaScript', 'TypeScript', 'SQL', 'C++', 'MySQL', 'MongoDB'],
-  },
-  {
-    category: 'Backend & APIs',
-    items: ['Spring Boot', 'Node.js', 'Express.js', 'REST APIs', 'JWT / OAuth 2.0', 'WebSockets'],
+    category: 'AI & LLMs',
+    items: ['RAG', 'AI Agents', 'Multi-Agent Systems', 'LangChain', 'LangGraph', 'Prompt Engineering', 'LLM Document Extraction', 'Similarity Search', 'OpenAI API'],
   },
   {
     category: 'Frontend',
-    items: ['React.js', 'TypeScript', 'MUI', 'PDF.js'],
+    items: ['React.js', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'Redux Toolkit', 'React Query', 'Tailwind CSS', 'MUI v5', 'Streaming Chat UI', 'PDF.js'],
+  },
+  {
+    category: 'Backend',
+    items: ['Java', 'Spring Boot', 'Python', 'Flask', 'Node.js', 'Express.js', 'Microservices', 'REST APIs', 'Event-Driven Processing (SQS)', 'WebSockets', 'SSE', 'OAuth 2.0'],
+  },
+  {
+    category: 'Data & ML',
+    items: ['MySQL', 'MongoDB', 'Redis', 'Elasticsearch', 'SQL', 'TensorFlow', 'XGBoost', 'CNN Fine-tuning'],
   },
   {
     category: 'Cloud & DevOps',
-    items: ['AWS S3', 'AWS Lambda', 'DynamoDB', 'Elasticsearch', 'Kibana', 'Docker', 'Jenkins (CI/CD)'],
+    items: ['AWS S3', 'AWS SQS', 'AWS Lambda', 'AWS ECS', 'Docker', 'Jenkins (CI/CD)', 'Kibana', 'SonarQube', 'Git'],
   },
   {
-    category: 'Testing & Quality',
-    items: ['JUnit', 'Test Automation', 'SonarQube', 'Postman'],
+    category: 'Testing & Practices',
+    items: ['Playwright (E2E)', 'Jest', 'React Testing Library', 'JUnit', 'TDD', 'Code Reviews', 'Agile / Scrum'],
   },
   {
-    category: 'Tools & Practices',
-    items: ['Git / GitHub', 'Perforce', 'Figma', 'OOP', 'DSA', 'JIRA / Scrum'],
+    category: 'AI Developer Tools',
+    items: ['Claude', 'GitHub Copilot (Agent mode, Custom Instructions, Custom Agents)', 'Cursor'],
   },
 ];

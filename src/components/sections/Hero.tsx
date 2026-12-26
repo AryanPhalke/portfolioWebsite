@@ -32,9 +32,11 @@ const Hero = () => (
         </m.p>
 
         <m.p className="hero-lede" {...rise(0.22)}>
-          Full-stack developer with about two years building <strong>Esko’s CAD on Cloud</strong>, a CAD/PLM
-          SaaS product, and working directly with clients like <strong>P&amp;G</strong> to turn requirements
-          and production issues into shipped releases. Lately I’ve been building multi-agent AI systems.
+          Full-stack developer with 2.5 years building React/TypeScript front ends and Java Spring Boot
+          services for <strong>Esko’s CAD on Cloud</strong>, a CAD/PLM SaaS platform used by enterprise
+          clients including <strong>P&amp;G</strong>. I build conversational AI assistants end to end with{' '}
+          <strong>LangChain and LangGraph</strong>: agent routing, retrieval-grounded answers and streaming
+          chat UIs.
         </m.p>
 
         <m.div className="hero-ctas" {...rise(0.3)}>
@@ -72,11 +74,11 @@ const Hero = () => (
         />
         <figcaption className="hero-chip hero-chip-top">
           <span className="chip-k">Recent</span>
-          AryanAI · multi-agent chatbot
+          cortexAI · multi-agent assistant
         </figcaption>
         <div className="hero-chip hero-chip-bottom" aria-hidden>
           <span className="chip-k">Stack</span>
-          React · TS · Java · Spring
+          React · TS · Java · LangGraph
         </div>
       </m.figure>
     </div>
